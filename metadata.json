@@ -1,0 +1,6 @@
+{
+  "name": "RoadSense AI",
+  "description": "Intelligent civic infrastructure monitoring platform that turns potholes into push notifications using AI and real-time tracking.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["AI-powered reporting", "Real-time tracking", "Interactive maps", "Rewards system"]
+}
