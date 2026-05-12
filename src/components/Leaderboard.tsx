@@ -78,7 +78,7 @@ export default function Leaderboard() {
           <motion.div 
             initial={{ height: 0 }} 
             animate={{ height: '220px' }} 
-            className="w-full bg-gradient-to-b from-electric-yellow/20 to-transparent mt-4 rounded-t-[3rem] flex flex-col items-center justify-center pt-4 border-t border-x border-electric-yellow/20 relative"
+            className="w-full bg-gradient-to-b from-electric-yellow/20 to-transparent mt-4 rounded-t-[3rem] flex flex-col items-center justify-center pt-4 border-t border-x border-electric-yellow/20"
           >
              <div className="absolute inset-x-0 top-0 h-1 bg-electric-yellow shadow-[0_0_20px_rgba(255,209,102,0.5)]" />
              <p className="font-black text-4xl sm:text-6xl text-electric-yellow">{TOP_CITIZENS[0].points}</p>
@@ -170,7 +170,7 @@ export default function Leaderboard() {
 
       {/* User Status Card */}
       {isAuthenticated && currentUser && (
-        <div className="mt-12 bg-vibrant-teal/40 backdrop-blur-2xl rounded-[3rem] border border-white/10 p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden shadow-2xl">
+        <div className="mt-12 bg-vibrant-teal/40 backdrop-blur-2xl rounded-[3rem] border border-white/10 p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
            <div className="flex items-center gap-6 relative z-10">
               <div className="w-16 h-16 rounded-full border-4 border-electric-yellow overflow-hidden ring-4 ring-electric-yellow/10">
                  <img src="https://i.pravatar.cc/150?u=admin" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
